@@ -1,0 +1,44 @@
+[
+  {
+    "campaign_id": "CAMP-001",
+    "campaign_name": "Summer Sale Blitz",
+    "region": "APAC",
+    "priority": "high",
+    "budget_usd": 50000
+  },
+  {
+    "campaign_id": "CAMP-002",
+    "campaign_name": "Winter Collection",
+    "region": "EMEA",
+    "priority": "normal",
+    "budget_usd": 10000
+  },
+  {
+    "campaign_id": "CAMP-003",
+    "campaign_name": "Back to School",
+    "region": "AMER",
+    "priority": "normal",
+    "budget_usd": 4000
+  },
+  {
+    "campaign_id": "CAMP-004",
+    "campaign_name": "New Year Deals",
+    "region": "LATAM",
+    "priority": "normal",
+    "budget_usd": 1000
+  },
+  {
+    "campaign_id": "CAMP-005",
+    "campaign_name": "Spring Catalog",
+    "region": "AMER",
+    "priority": "high",
+    "budget_usd": 8000
+  },
+  {
+    "campaign_id": "CAMP-006",
+    "campaign_name": "Members Week",
+    "region": "APAC",
+    "priority": "normal",
+    "budget_usd": 2500
+  }
+]
