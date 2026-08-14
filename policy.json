@@ -1,0 +1,54 @@
+{
+  "policy_name": "Channel Governance Policy",
+  "version": "1.0",
+  "channels": {
+    "email": {
+      "code": "email",
+      "name": "Email",
+      "cost_per_campaign_usd": 2000
+    },
+    "sms": {
+      "code": "sms",
+      "name": "SMS",
+      "cost_per_campaign_usd": 3500
+    },
+    "push": {
+      "code": "push",
+      "name": "Push Notification",
+      "cost_per_campaign_usd": 2500
+    },
+    "social": {
+      "code": "social",
+      "name": "Social Media",
+      "cost_per_campaign_usd": 4000
+    },
+    "inapp": {
+      "code": "inapp",
+      "name": "In-App",
+      "cost_per_campaign_usd": 3000
+    }
+  },
+  "regional_eligibility": {
+    "APAC": [
+      "email",
+      "push",
+      "social"
+    ],
+    "EMEA": [
+      "email",
+      "social",
+      "inapp"
+    ],
+    "AMER": [
+      "email",
+      "sms",
+      "push",
+      "social"
+    ],
+    "LATAM": [
+      "email",
+      "sms",
+      "inapp"
+    ]
+  }
+}
